@@ -1,0 +1,253 @@
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\23.11.exe.config
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\23.11.exe
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\23.11.pdb
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\Google.Protobuf.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\MySql.Data.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Buffers.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Memory.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\ZstdSharp.dll
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\Google.Protobuf.pdb
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\Google.Protobuf.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\MySql.Data.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Buffers.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Memory.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.csproj.AssemblyReference.cache
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\_23._11.AdminForm.resources
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\_23._11.Properties.Resources.resources
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.csproj.GenerateResource.cache
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.csproj.CoreCompileInputs.cache
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.csproj.Up2Date
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.exe
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.pdb
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\23.11.exe.config
+C:\Users\ozp225mvr-08\Downloads\23.11\23.11\obj\Debug\_23._11.Klient.resources
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\23.11.exe.config
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\23.11.exe
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\23.11.pdb
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\Google.Protobuf.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\MySql.Data.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Buffers.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Memory.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\ZstdSharp.dll
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\Google.Protobuf.pdb
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\Google.Protobuf.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\MySql.Data.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Buffers.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Memory.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.csproj.AssemblyReference.cache
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.exe.config
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\_23._11.Klient.resources
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\_23._11.AdminForm.resources
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\_23._11.Properties.Resources.resources
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.csproj.GenerateResource.cache
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.csproj.CoreCompileInputs.cache
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.csproj.Up2Date
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.exe
+C:\Users\ozp225mvr-08\Downloads\-5-main\23.11\23.11\obj\Debug\23.11.pdb
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\23.11.exe.config
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\23.11.exe
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\23.11.pdb
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\Google.Protobuf.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\MySql.Data.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Buffers.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.IO.Pipelines.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Memory.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\ZstdSharp.dll
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\Google.Protobuf.pdb
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\Google.Protobuf.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\MySql.Data.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Buffers.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.IO.Pipelines.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Memory.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.csproj.AssemblyReference.cache
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\_23._11.Klient.resources
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\_23._11.AdminForm.resources
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\_23._11.Properties.Resources.resources
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.csproj.GenerateResource.cache
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.csproj.CoreCompileInputs.cache
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.csproj.Up2Date
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.exe
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.pdb
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\_23._11.InsertFormKlient.resources
+C:\Users\КОТЯ\Downloads\вииииии\вииииии\-5-main\-5-main\23.11\23.11\obj\Debug\23.11.exe.config
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.exe.config
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.exe
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.pdb
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\MySql.Data.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Buffers.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.IO.Pipelines.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Memory.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\ZstdSharp.dll
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.pdb
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\MySql.Data.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Buffers.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.IO.Pipelines.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Memory.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.AssemblyReference.cache
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.exe.config
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.InsertFormKlient.resources
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.Klient.resources
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.AdminForm.resources
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.Properties.Resources.resources
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.GenerateResource.cache
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.CoreCompileInputs.cache
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.Up2Date
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.exe
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.pdb
+C:\Users\КОТЯ\Pictures\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.MyForms.FormVizit.resources
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.exe.config
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.exe
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.pdb
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\MySql.Data.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Buffers.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Memory.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\ZstdSharp.dll
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.pdb
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\MySql.Data.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Buffers.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Memory.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.AssemblyReference.cache
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.exe.config
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.MyForms.FormVizit.resources
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.InsertFormKlient.resources
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.Klient.resources
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.AdminForm.resources
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.Properties.Resources.resources
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.GenerateResource.cache
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.CoreCompileInputs.cache
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.Up2Date
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.exe
+C:\Users\ozp225mvr-08\Downloads\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.pdb
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.exe.config
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.exe
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\23.11.pdb
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Hash.xxHash.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\MySql.Data.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Buffers.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.IO.Pipelines.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Memory.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Numerics.Vectors.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\ZstdSharp.dll
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\BouncyCastle.Cryptography.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.pdb
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\Google.Protobuf.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\K4os.Hash.xxHash.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\MySql.Data.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Buffers.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.IO.Pipelines.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Memory.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Numerics.Vectors.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\5 курс БД_УП\23.11\23.11\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.AssemblyReference.cache
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.exe.config
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.MyForms.FormVizit.resources
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.InsertFormKlient.resources
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.Klient.resources
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.AdminForm.resources
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\_23._11.Properties.Resources.resources
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.GenerateResource.cache
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.CoreCompileInputs.cache
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.csproj.Up2Date
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.exe
+D:\5 курс БД_УП\23.11\23.11\obj\Debug\23.11.pdb
